@@ -2,9 +2,11 @@ Title: Inicio / Datos abiertos / API JSON /Códigos identificadores de tablas y 
 
 URL Source: https://www.ine.es/dyngs/DAB/index.htm?cid=1104
 
-Published Time: Wed, 25 Nov 2026 17:37:35 GMT
+Published Time: Fri, 04 Dec 2026 12:00:56 GMT
 
 Markdown Content:
+Aviso a los usuarios
+
 [![Image 1: SIGLAS Instituto Nacional de Estadística](https://www.ine.es/menus/_b/img/LogoINE.svg)](https://www.ine.es/)
 
 *   [English](https://www.ine.es/dyngs/DAB/en/index.htm?cid=1104 "English Page")
@@ -77,7 +79,7 @@ El identificador de una serie de Tempus3 se obtiene a través de las tablas de I
 *   [Mapa web](https://www.ine.es/indiceweb.htm)
 *   [Aviso legal](https://www.ine.es/dyngs/AYU/index.htm?cid=125)
 *   [Accesibilidad](https://www.ine.es/dyngs/AYU/index.htm?cid=127)
-*   [Prensa](https://www.ine.es/prensa/seccion_prensa.htm)
+*   [Prensa](https://www.ine.es/dyngs/Prensa/index.htm?cid=1608)
 *   [Clasificaciones y estándares](https://www.ine.es/dyngs/MYP/index.htm?cid=1)
 *   [Nuevos proyectos](https://www.ine.es/dyngs/MYP/index.htm?cid=10)
 
@@ -110,4 +112,18 @@ El identificador de una serie de Tempus3 se obtiene a través de las tablas de I
 
 Volver arriba
 
-Este sitio utiliza cookies para ofrecerle una mejor experiencia de navegación. Obtenga más información sobre [cómo utilizamos las cookies.](https://www.ine.es/dyngs/AYU/index.htm?cid=302)[Aceptar](https://www.ine.es/dyngs/DAB/index.htm?cid=1104)
+Cerrar
+
+![Image 7](https://www.ine.es/menus//_b/img/aviso.svg)
+
+## Aviso a los usuarios
+
+Por motivos de mantenimiento, este portal web permanecerá fuera de servicio desde el día 9 de diciembre a las 13:00 horas hasta la mañana del 10 de diciembre.
+
+Lamentamos las molestias que esta interrupción pueda ocasionar.
+
+- [x] No volver a mostrar 
+
+Este sitio utiliza cookies para ofrecerle una mejor experiencia de navegación. Obtenga más información sobre [cómo utilizamos las cookies.](https://www.ine.es/dyngs/AYU/index.htm?cid=302)
+
+[Aceptar todas](https://www.ine.es/dyngs/DAB/index.htm?cid=1104 "Esta opción implica aceptar todas las cookie")[Denegar](https://www.ine.es/dyngs/DAB/index.htm?cid=1104 "Esta opción implica denegar sólo las cookies no obligatorias")
